@@ -1,4 +1,3 @@
-# Spend_Anomaly_Detection_Alerting
 # Spend Anomaly Detection & Alerting
 
 > An AI-assisted spend-control concept that helps finance teams detect unusual employee spending early, investigate it with context, and resolve cases without drowning reviewers in noisy alerts.
