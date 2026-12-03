@@ -10,11 +10,13 @@
 <p align="center">
   <a href="[prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/)"><strong>▶ Open the Interactive Prototype</strong></a>
   &nbsp;·&nbsp;
-  <a href="docs/product/product-requirements.md">PRD</a>
+  <a href="https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/source-research-prd-nfrs.pdf">PRD</a>
   &nbsp;·&nbsp;
-  <a href="docs/architecture/system-architecture.md">Architecture</a>
+  <a href="https://www.figma.com/design/DL1JfeZq3S0crJ0jrwW5OT/Spend-Anomaly-Detection?node-id=4-2&p=f&t=DpSlInsdz0KKChrM-0">Figma Designs</a>
   &nbsp;·&nbsp;
-  <a href="docs/operations/rollout-and-model-lifecycle.md">Rollout & Model Lifecycle</a>
+  <a href="https://github.com/ujjwal-lang/Spend_Anomaly_Detection/tree/main/docs/architecture">Architecture</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ujjwal-lang/Spend_Anomaly_Detection/tree/main/docs/operations">Rollout & Model Lifecycle</a>
 </p>
 
 ---
@@ -45,18 +47,18 @@ A spend alert is valuable only when a reviewer can understand **who, what, how m
 
 | Resource | Description |
 |---|---|
-| [Interactive Prototype]([prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/)) | Multi-channel front-end simulation |
+| [Interactive Prototype](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/) | Multi-channel front-end simulation |
 | [Figma Designs](https://www.figma.com/design/DL1JfeZq3S0crJ0jrwW5OT/Spend-Anomaly-Detection?node-id=4-2&p=f&t=DpSlInsdz0KKChrM-0) | Product screens, user journeys and interaction designs |
-| [Product Requirements (PRD)](docs/product/product-requirements.md) | Problem definition, scope, requirements and product decisions |
-| [Detector Specifications](docs/product/detector-specifications.md) | Detection logic, signals and safeguards |
-| [User Stories & Acceptance Criteria](docs/product/user-stories-and-acceptance-criteria.md) | Functional requirements and expected behaviour |
-| [Metrics & Alert Policy](docs/product/metrics-and-alert-policy.md) | Success metrics, severity thresholds and alert policies |
-| [System Architecture](docs/architecture/system-architecture.md) | Proposed architecture and system flow |
-| [Domain Model](docs/architecture/domain-model.md) | Core entities and relationships |
-| [Research Synthesis](docs/research/research-synthesis.md) | Research findings and product implications |
-| [Rollout & Model Lifecycle](docs/operations/rollout-and-model-lifecycle.md) | Rollout gates, monitoring and model lifecycle |
-| [Risks & Open Questions](docs/operations/risks-and-open-questions.md) | Product, operational and implementation risks |
-| [Original Research, PRD & NFRs]([docs/source-research-prd-nfrs.pdf](https://docs.google.com/document/d/1GEOHl8Wupb90YM4yUOOY2bH63IGM8pR2eNuH5f-8SOw/edit?usp=sharing)) | Source document for this project |
+| [Product Requirements (PRD)](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/source-research-prd-nfrs.pdf) | Problem definition, scope, requirements and product decisions |
+| [Detector Specifications](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/product/detector-specifications.md) | Detection logic, signals and safeguards |
+| [User Stories & Acceptance Criteria](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/product/user-stories-and-acceptance-criteria.md) | Functional requirements and expected behaviour |
+| [Metrics & Alert Policy](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/product/metrics-and-alert-policy.md) | Success metrics, severity thresholds and alert policies |
+| [System Architecture](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/architecture/system-architecture.md) | Proposed architecture and system flow |
+| [Domain Model](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/architecture/domain-model) | Core entities and relationships |
+| [Research Synthesis](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/%20research/research-synthesis.md) | Research findings and product implications |
+| [Rollout & Model Lifecycle](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/operations/rollout-and-model-lifecycle) | Rollout gates, monitoring and model lifecycle |
+| [Risks & Open Questions](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/operations/risks-and-open-questions) | Product, operational and implementation risks |
+| [Original Research, PRD & NFRs](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/source-research-prd-nfrs.pdf) | Source document for this project |
 
 ## 4. What Is in This Repository?
 
@@ -81,7 +83,7 @@ The prototype is a **front-end interaction simulation**, not a production applic
 4. Explore temporary holds, case resolution, and detector-quality/backtest concepts where surfaced in the UI.
 5. Use the prototype's reset control to restore the demo state.
 
-**Prototype access:** [Open the interactive prototype]([prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/)).
+**Prototype access:** [Open the interactive prototype](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/).
 
 The prototype uses illustrative/sample data and browser-side state. Some AI-assisted actions may depend on an available runtime capability; the core experience should be evaluated as a UX simulation.
 
@@ -120,7 +122,7 @@ The Figma file contains the product screens, user journeys and interaction desig
 | Duplicate or reused claims | Exact/near-duplicate card and reimbursement records, or reused receipt images | Split bills and legitimate recurring subscriptions are accounted for |
 | Out-of-pattern merchant or context | Combination of unusual category, risk category, timing and location signals | Weak signals are combined; low severity by default |
 
-See [Detector Specifications](docs/product/detector-specifications.md) for detailed logic and examples from the product brief.
+See [Detector Specifications](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/product/detector-specifications.md) for detailed logic and examples from the product brief.
 
 ### Severity and Routing
 
@@ -237,11 +239,11 @@ Protected attributes are excluded from model features; fairness is monitored acr
 
 ## 14. Source of Truth
 
-The detailed source document is [**Original Research, PRD & NFRs**]([docs/source-research-prd-nfrs.pdf](https://docs.google.com/document/d/1GEOHl8Wupb90YM4yUOOY2bH63IGM8pR2eNuH5f-8SOw/edit?usp=sharing)).
+The detailed source document is [**Original Research, PRD & NFRs**](https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/source-research-prd-nfrs.pdf).
 
 This repository reorganises and summarises that work for discoverability; it does not replace the source document.
 
-The prototype is preserved in [prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/)).
+The prototype is preserved in [prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/).
 
 ---
 
