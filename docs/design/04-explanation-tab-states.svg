@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560">
+<title>04 Explanation tab states</title>
+<g id="04 Explanation tab states">
+<rect x="0" y="0" width="1440" height="560" fill="#FFFFFF"/>
+<text x="40" y="48" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#101828">Explanation tab: three states</text>
+<text x="40" y="72" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#667085">The tab label and contents change as the conversation progresses. The reviewer never leaves the case.</text>
+<g id="State 1">
+<rect x="41.0" y="102" width="437.3333333333333" height="400" fill="#101828" rx="12"/>
+<rect x="41.0" y="102" width="437.3333333333333" height="400" rx="12" fill="#101828" opacity="0.04"/>
+<rect x="40.0" y="100" width="437.3333333333333" height="400" fill="#FFFFFF" rx="12" stroke="#EAECF0" stroke-width="1"/>
+</g>
+<text x="60.0" y="130" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#667085">1 · Not requested</text>
+<text x="60.0" y="162" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#175CD3">Explanation</text>
+<line x1="60.0" y1="174" x2="150.86" y2="174" stroke="#175CD3" stroke-width="2"/>
+<line x1="60.0" y1="175" x2="457.3333333333333" y2="175" stroke="#EAECF0" stroke-width="1"/>
+<text x="60.0" y="206" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">Empty state with a short</text>
+<text x="60.0" y="228" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">explanation of what Rohan</text>
+<text x="60.0" y="250" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">will see, and a primary</text>
+<text x="60.0" y="272" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">“Request explanation” button.</text>
+<rect x="233.66666666666666" y="180" width="44" height="44" fill="#EFF8FF" rx="10"/>
+<path d="M273.66666666666663 202.0 a1.6 1.6 0 0 1 -1.6 1.6 H263.66666666666663 l-3.4 3.4 V195.6 a1.6 1.6 0 0 1 1.6 -1.6 h11.8 a1.6 1.6 0 0 1 1.6 1.6 Z" fill="none" stroke="#175CD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="Button / Request explanation">
+<rect x="60.0" y="440" width="397.3333333333333" height="38" fill="#175CD3" rx="8" stroke="#175CD3" stroke-width="1"/>
+<text x="258.66666666666663" y="464.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Request explanation</text>
+</g>
+<g id="State 2">
+<rect x="502.3333333333333" y="102" width="437.3333333333333" height="400" fill="#101828" rx="12"/>
+<rect x="502.3333333333333" y="102" width="437.3333333333333" height="400" rx="12" fill="#101828" opacity="0.04"/>
+<rect x="501.3333333333333" y="100" width="437.3333333333333" height="400" fill="#FFFFFF" rx="12" stroke="#EAECF0" stroke-width="1"/>
+</g>
+<text x="521.3333333333333" y="130" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#667085">2 · Requested</text>
+<text x="521.3333333333333" y="162" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#175CD3">Explanation requested</text>
+<circle cx="703.7933333333333" cy="157" r="4" fill="#175CD3"/>
+<line x1="521.3333333333333" y1="174" x2="710.7933333333333" y2="174" stroke="#175CD3" stroke-width="2"/>
+<line x1="521.3333333333333" y1="175" x2="918.6666666666666" y2="175" stroke="#EAECF0" stroke-width="1"/>
+<text x="521.3333333333333" y="206" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">The sent message is shown,</text>
+<text x="521.3333333333333" y="228" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">with a “Waiting on Rohan’s</text>
+<text x="521.3333333333333" y="250" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">reply” row. The case</text>
+<text x="521.3333333333333" y="272" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">deadline is paused.</text>
+<g id="Waiting">
+<rect x="521.3333333333333" y="430" width="397.3333333333333" height="44" fill="#F9FAFB" rx="8" stroke="#D0D5DD" stroke-width="1"/>
+<circle cx="541.3333333333333" cy="452" r="8" fill="none" stroke="#D0D5DD" stroke-width="2"/>
+<path d="M541.3333333333333 444 a8 8 0 0 1 8 8" fill="none" stroke="#175CD3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="559.3333333333333" y="456" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#101828">Waiting on Rohan’s reply</text>
+</g>
+<g id="State 3">
+<rect x="963.6666666666666" y="102" width="437.3333333333333" height="400" fill="#101828" rx="12"/>
+<rect x="963.6666666666666" y="102" width="437.3333333333333" height="400" rx="12" fill="#101828" opacity="0.04"/>
+<rect x="962.6666666666666" y="100" width="437.3333333333333" height="400" fill="#FFFFFF" rx="12" stroke="#EAECF0" stroke-width="1"/>
+</g>
+<text x="982.6666666666666" y="130" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#667085">3 · Received</text>
+<text x="982.6666666666666" y="162" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#175CD3">Explanation received</text>
+<circle cx="1156.8666666666666" cy="157" r="4" fill="#067647"/>
+<line x1="982.6666666666666" y1="174" x2="1163.8666666666666" y2="174" stroke="#175CD3" stroke-width="2"/>
+<line x1="982.6666666666666" y1="175" x2="1380.0" y2="175" stroke="#EAECF0" stroke-width="1"/>
+<text x="982.6666666666666" y="206" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">Rohan’s reply and any</text>
+<text x="982.6666666666666" y="228" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">attachment appear below</text>
+<text x="982.6666666666666" y="250" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">the question, as a</text>
+<text x="982.6666666666666" y="272" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#344054">two-message conversation.</text>
+<g id="Received">
+<rect x="982.6666666666666" y="430" width="397.3333333333333" height="44" fill="#ECFDF3" rx="8" stroke="#ABEFC6" stroke-width="1"/>
+<text x="998.6666666666666" y="456" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#067647">Reply received. Review, then resolve.</text>
+</g>
+<text x="40" y="540" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Wireframe. Manager-context uses the same three-state pattern.</text>
+</g>
+</svg>
