@@ -7,15 +7,6 @@
 **Primary user:** Finance reviewer  
 **Decision principle:** The system surfaces evidence; a human makes every consequential decision.
 
-<p align="center">
-  <a href="prototype/index.html"><strong>▶ Open the interactive prototype</strong></a>
-  ·
-  <a href="docs/product/product-requirements.md">PRD</a>
-  ·
-  <a href="docs/architecture/system-architecture.md">Architecture</a>
-  ·
-  <a href="docs/operations/rollout-and-model-lifecycle.md">Rollout & model lifecycle</a>
-</p>
 
 ---
 
