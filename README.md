@@ -8,7 +8,7 @@
 **Decision principle:** The system surfaces evidence; a human makes every consequential decision.
 
 <p align="center">
-  <a href="[prototype/index.html](https://ujjwal-lang.github.io/Spend_Anomaly_Detection/)"><strong>▶ Open the Interactive Prototype</strong></a>
+  <a href="https://ujjwal-lang.github.io/Spend_Anomaly_Detection/"><strong>▶ Open the Interactive Prototype</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/ujjwal-lang/Spend_Anomaly_Detection/blob/main/docs/source-research-prd-nfrs.pdf">PRD</a>
   &nbsp;·&nbsp;
