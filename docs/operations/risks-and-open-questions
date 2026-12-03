@@ -1,0 +1,34 @@
+# Risks and open questions
+
+## Product and operational risks
+
+| Risk | Likelihood | Impact | Mitigation |
+|---|---|---|---|
+| Alert fatigue erodes adoption | Medium | High | Shadow-mode gate, reviewer budget, digest fallback below detector quality floor |
+| Employees feel surveilled | Medium | High | Neutral wording, expense-policy notice, managers do not see alerts by default, employee can reply |
+| Wrongly implying misconduct | Low | High | Human decision required; holds need click; ban accusatory wording; audit outcomes |
+| Cold start for new tenants | High | Medium | Peer-only mode; anonymised cross-tenant starting models; employee baselines from day 60 |
+| Merchant category data is poor | Medium | Medium | Merchant normalisation and miscategorisation feedback queue |
+| Employees learn thresholds | Medium | Medium | Do not expose thresholds; combine signals; person-level history |
+| Approver colludes with employee | Low | High | Conflict-of-interest routing and cross-employee receipt reuse detection |
+| Privacy/regulatory challenge | Low | High | DPIA before beta, legal review under applicable law, purpose limitation and RBAC |
+
+## Open questions to resolve before build/beta
+
+1. Which initial segment: mid-market (200–2,000 employees) or enterprise?
+2. Is temporary card hold technically available through target issuer APIs, and should it be included in beta?
+3. Do design partners have at least 12 months of sufficiently clean transaction history?
+4. Should any tenant permit line managers to see alerts by default?
+5. Is the feature a premium add-on or included in the highest plan?
+6. What legal basis, employee notice, retention period and cross-border processing controls apply in each launch jurisdiction?
+7. Which expense/card providers and employee directory systems are first integration priorities?
+8. Who is the alternate escalation owner when the controller is the subject of a case?
+
+## Assumptions to validate
+
+- Finance reviewers can consistently label cases using the three resolution codes.
+- The data can link card transactions and reimbursement claims with enough fidelity to detect cross-channel duplicates.
+- Merchant normalisation and peer cohort data are reliable enough for contextual comparisons.
+- Alert-quality targets can be met without unacceptable loss of detection coverage.
+- Design partners can supply representative historical data and support a four-week shadow exercise.
+risks-and-open-questions
