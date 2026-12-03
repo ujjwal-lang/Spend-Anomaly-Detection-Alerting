@@ -17,6 +17,8 @@ Non-Interactive
 
 These are static wireframes intended for layout and review.
 
+**[Link to the figma](https://www.figma.com/design/DL1JfeZq3S0crJ0jrwW5OT/Spend-Anomaly-Detection?node-id=4-2&p=f&t=DpSlInsdz0KKChrM-0)**
+
 The following features are available in the HTML prototype, not in these SVG files:
 
 Clickable behaviour
