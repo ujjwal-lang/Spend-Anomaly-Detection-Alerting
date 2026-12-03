@@ -1,0 +1,77 @@
+# Domain model (proposed)
+
+The entities below are a conceptual starting point for implementation. They are not an existing database schema.
+
+```mermaid
+erDiagram
+  TENANT ||--o{ EMPLOYEE : contains
+  TENANT ||--o{ SPEND_EVENT : receives
+  EMPLOYEE ||--o{ SPEND_EVENT : incurs
+  EMPLOYEE ||--o{ CASE : subject
+  CASE ||--o{ CASE_EVENT : groups
+  SPEND_EVENT ||--o{ CASE_EVENT : contributes
+  CASE ||--o{ ALERT_DELIVERY : notifies
+  CASE ||--o{ REVIEW_ACTION : records
+  CASE ||--o{ AUDIT_EVENT : audits
+  DETECTOR_VERSION ||--o{ DETECTION_RESULT : evaluates
+  SPEND_EVENT ||--o{ DETECTION_RESULT : evaluated
+  CASE ||--o{ RESOLUTION : closes
+  EMPLOYEE ||--o{ BASELINE : has
+  PAUSE_RULE }o--|| EMPLOYEE : scopes
+
+  TENANT {
+    string tenant_id PK
+    string name
+    string timezone
+    string retention_policy
+  }
+  EMPLOYEE {
+    string employee_id PK
+    string tenant_id FK
+    string role
+    string department
+    string location
+    string cost_centre
+    string approver_id
+  }
+  SPEND_EVENT {
+    string event_id PK
+    string employee_id FK
+    decimal amount
+    string currency
+    string merchant_id
+    string category
+    datetime occurred_at
+    string source_channel
+  }
+  CASE {
+    string case_id PK
+    string employee_id FK
+    string detector_family
+    int risk_score
+    string severity
+    string owner_id
+    string status
+    datetime created_at
+  }
+  AUDIT_EVENT {
+    string audit_event_id PK
+    string case_id FK
+    string actor_id
+    string action
+    datetime timestamp_utc
+    string previous_hash
+    string event_hash
+  }
+```
+
+## Key invariants
+
+- A case has exactly one accountable owner at a time.
+- No owner can violate conflict-of-interest routing rules.
+- One open case per employee per detector pattern; matching events within 14 days attach to the open case.
+- Every alert stores detector/model version, input values, score and thresholds for reproducibility.
+- Every reviewer action, notification, case view, receipt read, export and configuration change is audited.
+- Resolution code is one of `confirmed_issue`, `expected`, or `not_unusual`.
+- Pause rules are scoped, reasoned and always expire (maximum 90 days).
+- Audit entries are append-only and cryptographically chained.
