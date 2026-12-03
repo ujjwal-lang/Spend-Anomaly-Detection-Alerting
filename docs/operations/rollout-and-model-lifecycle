@@ -1,0 +1,49 @@
+# Rollout and model lifecycle
+
+## Rollout principle
+
+The key release decision is whether a detector earns the right to interrupt a finance reviewer. No customer sees a detector's alerts until shadow-mode evidence supports it. A detector that misses its gate remains in shadow mode; passing detectors can proceed independently.
+
+## Proposed 15-week rollout
+
+| Phase | Indicative timing | Work | Exit gate |
+|---|---|---|---|
+| 1. Design-partner readiness | Weeks 1–3 | Confirm segment, data access, policy mapping, roles, legal review and baseline data quality | Data and governance readiness |
+| 2. Shadow mode | Weeks 4–7 | Run detectors silently for four weeks; finance labels sample alerts | ≥40% useful alerts and within reviewer volume budget |
+| 3. Controlled beta | Weeks 8–11 | Enable only passing detectors; monitor routing, escalation, quality and employee response | Reliability, safety and usability gates met |
+| 4. General availability readiness | Weeks 12–15 | Expand tenants/detectors independently; operationalise weekly quality reviews | Controller sign-off and guardrails stable |
+
+*Timing is a planning interpretation of the source's approximately 15-week/four-phase rollout; validate sequencing with design partners.*
+
+## Feedback loop
+
+| Resolution code | Meaning | Required reason examples | System response |
+|---|---|---|---|
+| Confirmed issue | Real policy breach, error or misuse | Duplicate, personal spend, threshold gaming, other | Add to employee risk history; positive training label |
+| Expected | Pattern is real but justified | Approved event/travel, role change, client gifts, other | Offer time-bound pause; after 3 such closures in 30 days suggest standing pause for controller approval |
+| Not unusual | Detector was wrong | Baseline wrong, merchant miscategorised, data error, other | Negative label; five in a week opens tuning ticket |
+
+## Six tuning levers
+
+1. Four-week shadow mode and reviewer labelling before launch.
+2. Severity routing and per-reviewer alert budget; move overflow to digest, do not silently drop it.
+3. Case grouping: one open case per employee/pattern; add matching events for 14 days.
+4. Pause rules scoped to employee, merchant or role; require reason and expiry (maximum 90 days).
+5. Backtest every threshold change against the previous 90 days; show alert count and confirmed count before save.
+6. Weekly controller review of useful-alert rate, volume, median close time and expiry rate.
+
+## Model lifecycle
+
+- Recompute employee and peer baselines nightly.
+- Retrain anomaly models weekly on newly labelled cases.
+- Run champion/challenger versions in parallel.
+- Promote challenger only if precision improves without losing more than two percentage points of detection rate on planted test scenarios.
+- Monitor feature drift weekly with population stability index (PSI); PSI >0.2 alerts ML on-call.
+- Preserve model/rule version and feature/threshold snapshot for every alert.
+
+## Release and operational guardrails
+
+- At least 50 planted scenarios per detector; ≥90% detection coverage before release.
+- A detector below 25% useful for two consecutive weeks moves to digest-only.
+- Pause detector for reviewer overload, >10% unreviewed expiry, upheld employee complaint, or unexplained >2× alert disparity between comparable groups.
+- Processing lag >30 minutes triggers visible banner and ordered backlog processing.
